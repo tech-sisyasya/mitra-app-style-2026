@@ -1,0 +1,840 @@
+/* == GLOBAL RESET === */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+body{
+    background:#F5F5F5;
+    padding-bottom:80px;
+}
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+/* == TOP HEADER == */
+.top-header{
+    background:#102BBC;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom-left-radius:20px;
+    border-bottom-right-radius:20px;
+    color:#fff;
+}
+.header-left{
+    display:flex;
+    gap:12px;
+    align-items:center;
+}
+.header-left .avatar{
+    width:48px;
+    height:48px;
+    border-radius:50%;
+}
+.header-inbox{
+    position:relative;
+}
+.header-inbox .icon{
+    width:30px;
+}
+.header-inbox .badge{
+    position:absolute;
+    top:-5px;
+    right:-5px;
+    background:#DD0024;
+    padding:3px 7px;
+    font-size:12px;
+    border-radius:50px;
+    color:#fff;
+    font-weight:600;
+}
+
+/* == WALLET CARD == */
+.wallet-card{
+  width:92%;
+  margin:14px auto;
+  background:#ffffff;
+  padding:16px;
+  border-radius:14px;
+  box-shadow:0 4px 14px rgba(0,0,0,0.06);
+}
+
+.wallet-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.wallet-saldo{
+  font-size:13px;
+  color:#000;
+}
+.wallet-angka{
+  font-size:26px;
+  font-weight:700;
+  margin-top:4px;
+}
+
+.wallet-qr img{
+  width:70px;
+}
+
+.wallet-actions-modern {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.wallet-action-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.55);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.wallet-action-item img {
+    width: 20px;
+    height: 20px;
+}
+
+.wallet-action-item:hover {
+    transform: translateY(-4px);
+    background: rgba(255,255,255,0.75);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.wallet-action-item:active {
+    transform: scale(0.92);
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .wallet-actions-modern {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
+
+/* == MARQUEE == */
+.marquee-box{
+    display:flex;
+    align-items:center;
+    background:#102BBC;
+    color:#fff;
+    margin:15px;
+    padding:10px;
+    border-radius:12px;
+}
+.marquee-icon{
+    width:22px;
+    margin-right:10px;
+}
+
+/* == FEATURE STATS == */
+.feature-stats{
+    margin:15px;
+    background:#fff;
+    border-radius:15px;
+    padding:15px;
+    display:flex;
+    justify-content:space-around;
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+.fs-item{
+    text-align:center;
+}
+.fs-item h3{
+    font-size:24px;
+    color:#102BBC;
+}
+.fs-item p{
+    font-size:13px;
+    color:#666;
+}
+
+/* == PERFORMA BOX == */
+.performa-box{
+    margin:15px;
+    padding:15px;
+    background:#fff;
+    border-radius:18px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+.performa-box h3{
+    margin-bottom:5px;
+}
+.performa-status{
+    font-size:15px;
+    font-weight:600;
+    color:#102BBC;
+}
+
+/* == MENU GRID == */
+.menu-grid{
+    margin:15px;
+    background:#f8f9ff;
+    border-radius:18px;
+    padding:18px;
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:18px 12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+
+.menu-item{
+    text-decoration:none;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+    padding:12px 6px;
+    border-radius:14px;
+    background:#FFF;
+    transition:.25s ease;
+}
+
+.menu-item:hover{
+    transform:translateY(-4px);
+    box-shadow:0 5px 14px rgba(0,0,0,0.08);
+}
+
+.menu-item img{
+    width:36px;
+    height:36px;
+    object-fit:contain;
+    border-radius:10px;
+}
+
+.menu-item span{
+    font-size:12px;
+    font-weight:600;
+    color:#333;
+    text-align:center;
+    line-height:14px;
+}
+
+@media(max-width:420px){
+    .menu-grid{
+        grid-template-columns:repeat(2, 1fr);
+        gap:15px;
+    }
+}
+
+/* ANIMASI FLOAT + PULSE */
+@keyframes floatIcon {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0); }
+}
+
+@keyframes pulseSoft {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+
+/* ANIMASI HOVER */
+@keyframes bounceTap {
+    0% { transform: scale(1); }
+    40% { transform: scale(0.9); }
+    70% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+@keyframes tilt {
+    0% { transform: rotate(0deg); }
+    50% { transform: rotate(4deg); }
+    100% { transform: rotate(0deg); }
+}
+
+/* Terapkan animasi ke ikon */
+.menu-item img{
+    width:36px;
+    height:36px;
+    object-fit:contain;
+    border-radius:10px;
+
+    /* Animasi berjalan otomatis */
+    animation:
+        floatIcon 1.5s ease-in-out infinite,
+        pulseSoft 3s ease-in-out infinite;
+}
+
+/* Animasi saat hover */
+.menu-item:hover img{
+    animation:
+        bounceTap 0.45s ease,
+        tilt 0.55s ease;
+}
+
+/* Ripple Effect pada Ikon */
+.menu-item{
+    position:relative;
+    overflow:hidden; /* supaya ripple tidak keluar kotak icon */
+}
+
+.menu-item img{
+    width:36px;
+    height:36px;
+    object-fit:contain;
+    border-radius:10px;
+    position:relative;
+    z-index:2;
+}
+
+/* Ripple dibuat menggunakan pseudo-element */
+.menu-item::after{
+    content:"";
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:0;
+    height:0;
+    background:rgba(16, 43, 188, 0.25); /* warna biru BliBli transparan */
+    border-radius:50%;
+    transform:translate(-50%, -50%);
+    opacity:0;
+    transition:0.45s ease-out;
+}
+
+/* Saat hover → efek gelombang air */
+.menu-item:hover::after{
+    width:160%;
+    height:160%;
+    opacity:1;
+}
+
+/* == START BUTTON (PULSE) == */
+.start-btn{
+    display:flex;
+    justify-content:center;
+    margin:25px 0;
+}
+.start-btn a{
+    background:#102BBC;
+    color:#fff;
+    padding:14px 28px;
+    border-radius:50px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    animation:pulse 1.5s infinite;
+    box-shadow:0 4px 10px rgba(16,43,188,0.3);
+}
+.start-btn img{
+    width:22px;
+}
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.08);}
+    100%{transform:scale(1);}
+}
+
+/* == FLOATING CS == */
+.floating-cs{
+    position:fixed;
+    bottom:95px;
+    right:15px;
+    background:#102BBC;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+    animation:float 2s infinite ease-in-out;
+}
+.floating-cs img{
+    width:32px;
+}
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-8px);}
+    100%{transform:translateY(0);}
+}
+
+/* == EMPTY BOX (Aktivitas) == */
+.empty-box{
+    text-align:center;
+    margin-top:40px;
+    padding:20px;
+}
+.empty-icon{
+    width:110px;
+    animation:bounce 1.8s infinite;
+}
+@keyframes bounce{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-12px);}
+}
+.empty-btn{
+    margin-top:15px;
+    display:inline-block;
+    background:#102BBC;
+    color:#fff;
+    padding:10px 18px;
+    border-radius:50px;
+    animation:pulse 1.5s infinite;
+}
+
+/* == SWITCH BOX (Aktivitas) == */
+
+/* ============================
+   SWITCH TAB MODERN
+============================ */
+.switch-box{
+    display:flex;
+    gap:10px;
+    background:#fff;
+    padding:10px;
+    border-radius:16px;
+    box-shadow:0 4px 16px rgba(0,0,0,0.06);
+    margin:15px 0 20px;
+}
+
+.switch-item{
+    flex:1;
+    background:#f3f5ff;
+    padding:10px 0;
+    border-radius:12px;
+    text-align:center;
+    cursor:pointer;
+    transition:0.3s;
+    position:relative;
+}
+
+.switch-item img{
+    width:26px;
+    opacity:0.6;
+    transition:0.3s;
+}
+
+.switch-item span{
+    display:block;
+    font-size:13px;
+    margin-top:2px;
+    color:#6a6a6a;
+    transition:0.3s;
+}
+
+/* ACTIVE */
+.switch-item.active{
+    background:#102BBC;
+    box-shadow:0 4px 14px rgba(16,43,188,0.35);
+}
+
+.switch-item.active img{
+    opacity:1;
+    filter:brightness(200%);
+}
+
+.switch-item.active span{
+    color:#fff;
+    font-weight:600;
+}
+
+/* ============================
+   EMPTY BOX (Modern)
+============================ */
+.empty-box{
+    display:block;
+    background:#F5F5F5;
+    padding:28px 20px;
+    text-align:center;
+    border-radius:18px;
+    box-shadow:0 0px 0px rgba(0,0,0,0.06);
+    animation:fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn{
+    from{ opacity:0; transform:translateY(10px); }
+    to{ opacity:1; transform:translateY(0); }
+}
+
+.empty-icon{
+    width:150px;
+    opacity:0.9;
+    margin-bottom:10px;
+    animation:iconBounce 2.5s infinite ease-in-out;
+}
+
+/* Bounce halus */
+@keyframes iconBounce{
+    0%,100%{ transform:translateY(0); }
+    50%{ transform:translateY(-9px); }
+}
+
+.empty-box h3{
+    font-size:18px;
+    margin-top:10px;
+    color:#1c1c1c;
+}
+
+.empty-box p{
+    font-size:14px;
+    color:#6f6f6f;
+    margin:5px 0 15px;
+}
+
+/* Tombol pulse */
+.empty-btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:#102BBC;
+    color:#fff;
+    border-radius:50px;
+    font-size:14px;
+    animation:pulseBtn 2s infinite;
+}
+
+@keyframes pulseBtn{
+    0%{ transform:scale(1); opacity:1; }
+    50%{ transform:scale(1.08); opacity:0.75; }
+    100%{ transform:scale(1); opacity:1; }
+}
+
+.switch-box,
+.empty-box{
+    margin-left:18px;
+    margin-right:18px;
+}
+
+
+/* == WALLET FULL PAGE == */
+.title-wallet{
+    margin:15px;
+    font-weight:700;
+    font-size:20px;
+}
+.wallet-full{
+    margin-top:20px;
+}
+.wallet-feature-list{
+    margin:50px;
+    text-align:center;
+    padding:15px;
+    background:#fff;
+    border-radius:18px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+.wfl-icon{
+    width:100px;
+    animation:float 2s infinite ease-in-out;
+}
+.wallet-feature-list h3{
+    margin-top:10px;
+}
+
+/* == AKUN PAGE == */
+/* =============================
+   PROFILE CARD PREMIUM
+============================= */
+.account-profile{
+    margin: 20px auto 25px;
+    width: 92%;
+    background: linear-gradient(145deg, #102BBC, #102BBC);
+    border-radius: 22px;
+    padding: 28px 22px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.account-profile .acc-avatar{
+    width: 95px;
+    height: 95px;
+    margin: auto;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid rgba(255,255,255,0.3);
+}
+
+.account-profile .acc-avatar img{
+    width: 100%;
+}
+
+.acc-name{
+    margin-top: 12px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.acc-level{
+    margin-top: 4px;
+    opacity: 0.85;
+    font-size: 14px;
+}
+
+/* =============================
+   ACCOUNT MENU GLASSMORPHISM
+============================= */
+.account-menu{
+    width: 92%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.acc-item{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 18px;
+    border-radius: 18px;
+
+    background: rgba(255,255,255,0.35);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: 0.25s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.acc-item:hover{
+    transform: translateY(-3px) scale(1.02);
+}
+
+.acc-item img{
+    width: 32px;
+    height: 32px;
+}
+
+.acc-text h4{
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.acc-text p{
+    font-size: 12px;
+    margin-top: 3px;
+    opacity: 0.65;
+}
+
+.acc-arrow{
+    margin-left: auto;
+    font-size: 26px;
+    opacity: 0.4;
+}
+
+.logout-btn{
+    background: rgba(255, 87, 87, 0.25);
+    color: #DD0024;
+}
+
+/* =============================
+   RIPPLE HOVER EFFECT PREMIUM
+============================= */
+.ripple {
+    position: relative;
+    overflow: hidden;
+}
+
+.ripple:after {
+    content: "";
+    position: absolute;
+    background: rgba(255,255,255,0.45);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    transform: scale(0);
+    opacity: 0.7;
+    transition: transform 0.55s ease, opacity 0.55s ease;
+    pointer-events: none;
+}
+
+.ripple:hover:after {
+    transform: scale(28);
+    opacity: 0;
+}
+
+/* === MODAL POPUP PREMIUM === */
+.modal{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.55);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+    padding:20px;
+}
+
+.modal-content{
+    width:85%;
+    background:#ffffff;
+    padding:22px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 12px 40px rgba(0,0,0,0.15);
+    animation:modalPop 0.25s ease;
+}
+
+/* Animasi masuk */
+@keyframes modalPop{
+    0%{transform:scale(0.85); opacity:0;}
+    100%{transform:scale(1); opacity:1;}
+}
+
+/* MENU GRID */
+.modal-menu{
+    margin-top:15px;
+    display:flex;
+    justify-content:center;
+    gap:35px;
+}
+
+/* ITEM */
+.modal-menu a{
+    text-align:center;
+    text-decoration:none;
+    color:#000;
+    width:85px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    transition:0.25s;
+}
+
+/* ICON */
+.modal-menu img{
+    width:60px;
+    height:60px;
+    padding:10px;
+    background:#F4F7FF;
+    border-radius:16px;
+    margin-bottom:8px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    transition:0.25s ease;
+}
+
+/* TEKS */
+.modal-menu span{
+    font-size:14px;
+    font-weight:600;
+    margin-top:4px;
+}
+
+/* HOVER EFEK PREMIUM */
+.modal-menu a:hover img{
+    transform:translateY(-4px) scale(1.05);
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* CLOSE BUTTON */
+.modal-close{
+    margin-top:22px;
+    display:inline-block;
+    background:#102BBC;
+    color:#fff;
+    padding:10px 22px;
+    border-radius:50px;
+    font-weight:600;
+    transition:0.25s;
+}
+
+.modal-close:hover{
+    background:#0c22a2;
+}
+
+/* ============================
+   BOTTOM NAV MODERN 2026
+============================ */
+.bottom-nav{
+    position:fixed;
+    bottom:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-around;
+    background:#ffffff;
+    padding:10px 0 12px;
+    border-top-left-radius:0px;
+    border-top-right-radius:0px;
+    box-shadow:0 -4px 20px rgba(0,0,0,0.08);
+    z-index:999;
+}
+
+.bn-item{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:4px;
+    flex:1;
+    padding:6px 0;
+    position:relative;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.bn-item img{
+    width:24px;
+    height:24px;
+    opacity:0.6;
+    transition:0.3s ease;
+}
+
+.bn-item span{
+    font-size:11px;
+    opacity:0.6;
+    transition:0.3s;
+}
+
+/* ACTIVE STATE */
+.bn-item.active img{
+    opacity:1;
+    transform:translateY(-3px) scale(1.15);
+}
+
+.bn-item.active span{
+    opacity:1;
+    color:#102BBC;
+    font-weight:600;
+}
+
+/* Highlight Bulat Modern ala BliBli */
+.bn-item.active::before{
+    content:"";
+    position:absolute;
+    top:-8px;
+    width:38px;
+    height:38px;
+    background:rgba(16, 43, 188, 0.18);
+    border-radius:50%;
+    z-index:-1;
+    animation:navPop 0.35s ease;
+}
+
+/* Animasi pop kecil saat berubah */
+@keyframes navPop{
+    0%{ transform:scale(0); opacity:0; }
+    100%{ transform:scale(1); opacity:1; }
+}
+
+/* Hover terasa lembut */
+.bn-item:active img{
+    transform:scale(0.85);
+}
